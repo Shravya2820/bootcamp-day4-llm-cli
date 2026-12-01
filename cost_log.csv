@@ -1,0 +1,3 @@
+timestamp_utc,model,mode,input_tokens,output_tokens,cost_usd,cost_inr
+2026-12-01T07:21:11.251857+00:00,claude-haiku-4-5-20251001,simulated,21,28,0.000161,0.0139
+2026-12-01T07:21:29.591426+00:00,claude-haiku-4-5-20251001,simulated,53,31,0.000208,0.0180
